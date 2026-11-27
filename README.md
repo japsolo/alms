@@ -19,7 +19,7 @@ Aquí se puede [(ver documento)](https://docs.google.com/document/d/1K2sLDGdLyoJ
   align-items: stretch;
   border: 0.06em solid var(--cpp-azul);
   font-family: var(--font-family-sans-serif, Figtree, sans-serif);
-  font-size: 48px; /* cambia solo esto para escalar el logo completo */
+  font-size: 48px;
   line-height: 1;
   letter-spacing: -0.02em;
   margin-bottom: 16px;
