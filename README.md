@@ -106,3 +106,43 @@ Aquí se puede [(ver documento)](https://docs.google.com/document/d/16-dkhTE1tk-
 
 <img src="./assets/ALM426-inyectado-01.png" alt="mobile">
 <img src="./assets/ALM426-inyectado-02.png" alt="desktop">
+
+---
+
+# ALM462
+
+Aquí se puede [(ver documento)](https://docs.google.com/document/d/1U3XAjn0HIVCgEjoEFwv82sN4CiWpfbxj/edit?pli=1) para tener un poco más de contexto.
+
+### HTML Actual
+
+```html
+<!-- Se debe agregar la clase "club-premium"-->
+<div class="pbloque__texto club-premium">
+  <h2 class="pbloque__titulo">Club Plan Premium</h2>
+  <div class="pbloque__descripcion">
+    <p>Accede a <strong>descuentos exclusivos con marcas aliadas</strong> gracias a tu Plan Premium. Solo necesitas presentar tu certificación vigente del plan (no mayor a 30 días).</p>
+  </div>
+  <a class="pbloque__boton" href="/club-plan-premium">
+    <span>Ver descuentos</span>
+  </a>
+</div>
+```
+
+### Cambios en el CSS actual
+
+```css
+/* Al bloque con class="pbloque__texto" hay que agregarle la clase "club-premium" para que este cambio aplique solo a este bloque. */
+.pbloque__texto.club-premium {
+  text-align: center;
+}
+
+@media (min-width: 1100px) {
+  .pbloque__texto.club-premium {
+    text-align: left;
+  }
+}
+```
+
+### Demostración
+
+<img src="./assets/ALM462-inyectado.png" alt="mobile">
